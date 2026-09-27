@@ -1,4 +1,5 @@
 """Utilidades de senha (stdlib; troque por bcrypt/passlib em prod)."""
+
 import hashlib
 import hmac
 import os

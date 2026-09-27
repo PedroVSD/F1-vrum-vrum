@@ -23,3 +23,6 @@ uv run pytest -q
 ```bash
 docker compose up --build
 ```
+
+python-jose -> pyjwt
+passlib -> pwdlib
