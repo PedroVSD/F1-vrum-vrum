@@ -1,0 +1,14 @@
+[project]
+name = "api-projeto-f1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28.1",
+    "ipdb>=0.13.13",
+    "ipython>=9.17.1",
+    "pytest>=9.1.1",
+    "pytest-order>=1.5.0",
+    "sdb>=1.8",
+]
