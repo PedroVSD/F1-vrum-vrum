@@ -1,6 +1,5 @@
-def main():
-    print("Hello from api-projeto-f1!")
-
+"""Shim para rodar local: `python main.py` ou `uv run python main.py`."""
+import uvicorn
 
 if __name__ == "__main__":
-    main()
+    uvicorn.run("app.main:app", host="127.0.0.1", port=8000, reload=True)
