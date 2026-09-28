@@ -4,9 +4,11 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.api.v1.router import api_router
 from app.core.config import settings
 
+from .driver import Driver
+
 
 def create_app() -> FastAPI:
-    app = FastAPI(title=settings.app_name, debug=settings.debug)
+    app = FastAPI(title="F1 API", debug=settings.debug)
     app.add_middleware(
         CORSMiddleware,
         allow_origins=settings.cors_origins,
@@ -19,3 +21,14 @@ def create_app() -> FastAPI:
 
 
 app = create_app()
+
+
+@app.get("/")
+async def root():
+    return {"Message": "Hello from f1-api"}
+
+
+@app.get("/goat")
+async def max():
+    user_1 = Driver("Max", 3, "RBR")
+    return user_1.name
